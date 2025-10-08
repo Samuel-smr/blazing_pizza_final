@@ -1,0 +1,38 @@
+wwwroot\app.css
+wwwroot\bootstrap\bootstrap.min.css
+wwwroot\bootstrap\bootstrap.min.css.map
+wwwroot\css\site.css
+wwwroot\favicon.png
+wwwroot\font\quicksand-v8-latin-300.woff
+wwwroot\font\quicksand-v8-latin-300.woff2
+wwwroot\font\quicksand-v8-latin-500.woff
+wwwroot\font\quicksand-v8-latin-500.woff2
+wwwroot\font\quicksand-v8-latin-700.woff
+wwwroot\font\quicksand-v8-latin-700.woff2
+wwwroot\font\quicksand-v8-latin-regular.woff
+wwwroot\font\quicksand-v8-latin-regular.woff2
+wwwroot\font\quicksand.css
+wwwroot\img\bike.svg
+wwwroot\img\icon-512.png
+wwwroot\img\logo.svg
+wwwroot\img\pizza-slice.svg
+wwwroot\img\pizzas\bacon.jpg
+wwwroot\img\pizzas\brit.jpg
+wwwroot\img\pizzas\cheese.jpg
+wwwroot\img\pizzas\margherita.jpg
+wwwroot\img\pizzas\meaty.jpg
+wwwroot\img\pizzas\mushroom.jpg
+wwwroot\img\pizzas\pepperoni.jpg
+wwwroot\img\pizzas\salad.jpg
+wwwroot\img\user.svg
+wwwroot\site.css
+D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\BlazzingPizza\BlazzingPizza.Shared\wwwroot\app.css
+D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\BlazzingPizza\BlazzingPizza.Shared\wwwroot\bootstrap\bootstrap.min.css.map
+D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\BlazzingPizza\BlazzingPizza.Shared\wwwroot\bootstrap\bootstrap.min.css
+D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\BlazzingPizza\BlazzingPizza.Shared\wwwroot\css\site.css
+D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\BlazzingPizza\BlazzingPizza.Shared\wwwroot\font\quicksand.css
+D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\BlazzingPizza\BlazzingPizza.Shared\wwwroot\img\bike.svg
+D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\BlazzingPizza\BlazzingPizza.Shared\wwwroot\img\logo.svg
+D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\BlazzingPizza\BlazzingPizza.Shared\wwwroot\img\pizza-slice.svg
+D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\BlazzingPizza\BlazzingPizza.Shared\wwwroot\img\user.svg
+D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\BlazzingPizza\BlazzingPizza.Shared\wwwroot\site.css

@@ -1,0 +1,69 @@
+﻿@page "/IndexRazor"
+@inject HttpClient HttpClient
+@inject NavigationManager NavigationManager
+@using BlazingPizza.Shared.Model
+@using BlazzingPizza.Shared.Model
+@using BlazzingPizza.Shared.Components
+
+@using BlazzingPizza.Shared.Services
+@inject OrderState OrderState
+
+<div class="main">
+    <h1>Blazing Pizzas</h1>
+    <ul class="pizza-cards">
+        @if (specials != null)
+        {
+            @foreach (var special in specials)
+            {
+                <li @onclick="@(() => OrderState.ShowConfigurePizzaDialog(special))" style="background-image: url('@special.ImageUrl')">
+                    <div class="pizza-info">
+                        <span class="title">@special.Name</span>
+                        @special.Description
+                        <span class="price">@special.GetFormattedBasePrice()</span>
+                    </div>
+                </li>
+            }
+        }
+    </ul>
+</div>
+
+@if (OrderState.ShowingConfigureDialog)
+{
+    <ConfigurePizzaDialog Pizza="OrderState.ConfiguringPizza"
+                          OnCancel="OrderState.CancelConfigurePizzaDialog"
+                          OnConfirm="OrderState.ConfirmConfigurePizzaDialog" />
+}
+
+
+@code {
+    private List<PizzaSpecial>? specials;
+    private bool _disposed;
+
+    protected override async Task OnInitializedAsync()
+    {
+        try
+        {
+            // ✅ Pastikan endpoint lengkap dan sesuai dengan API-mu
+            var baseUrl = NavigationManager.BaseUri;
+            specials = await HttpClient.GetFromJsonAsync<List<PizzaSpecial>>($"{baseUrl}specials");
+
+            if (!_disposed)
+                StateHasChanged();
+        }
+        catch (HttpRequestException ex)
+        {
+            Console.WriteLine($"⚠️ Gagal mengambil data specials: {ex.Message}");
+            specials = new List<PizzaSpecial>();
+        }
+        catch (ObjectDisposedException)
+        {
+            // Abaikan jika komponen sudah disposed
+        }
+    }
+
+    public void Dispose()
+    {
+        _disposed = true;
+    }
+}
+

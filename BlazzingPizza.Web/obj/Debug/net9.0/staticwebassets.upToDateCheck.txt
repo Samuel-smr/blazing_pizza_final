@@ -1,0 +1,23 @@
+wwwroot\css\site.css
+wwwroot\css\bootstrap.min.css
+wwwroot\img\bike.svg
+wwwroot\img\icon-512.png
+wwwroot\img\logo.svg
+wwwroot\img\pizza-slice.svg
+wwwroot\img\pizzas\bacon.jpg
+wwwroot\img\pizzas\brit.jpg
+wwwroot\img\pizzas\cheese.jpg
+wwwroot\img\pizzas\margherita.jpg
+wwwroot\img\pizzas\meaty.jpg
+wwwroot\img\pizzas\mushroom.jpg
+wwwroot\img\pizzas\pepperoni.jpg
+wwwroot\img\pizzas\salad.jpg
+wwwroot\img\user.svg
+wwwroot\app.css
+D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\BlazzingPizza\BlazzingPizza.Web\wwwroot\css\bootstrap.min.css
+D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\BlazzingPizza\BlazzingPizza.Web\wwwroot\css\site.css
+D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\BlazzingPizza\BlazzingPizza.Web\wwwroot\app.css
+D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\BlazzingPizza\BlazzingPizza.Web\wwwroot\img\bike.svg
+D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\BlazzingPizza\BlazzingPizza.Web\wwwroot\img\logo.svg
+D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\BlazzingPizza\BlazzingPizza.Web\wwwroot\img\pizza-slice.svg
+D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\BlazzingPizza\BlazzingPizza.Web\wwwroot\img\user.svg
