@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "SHsmwLq6G5o=",
+  "dgSpecHash": "VvTL4GlKmSo=",
   "success": true,
   "projectFilePath": "D:\\Kuliah\\Semester 5\\Pemrograman Mobile\\Pemrograman Mobile\\BlazzingPizza\\BlazzingPizza\\BlazzingPizza\\BlazzingPizza.csproj",
   "expectedPackageFiles": [
@@ -180,6 +180,10 @@
     "C:\\Users\\Hp\\.nuget\\packages\\xamarin.kotlinx.coroutines.core.jvm\\1.9.0.3\\xamarin.kotlinx.coroutines.core.jvm.1.9.0.3.nupkg.sha512",
     "C:\\Users\\Hp\\.nuget\\packages\\xamarin.kotlinx.serialization.core\\1.7.3.4\\xamarin.kotlinx.serialization.core.1.7.3.4.nupkg.sha512",
     "C:\\Users\\Hp\\.nuget\\packages\\xamarin.kotlinx.serialization.core.jvm\\1.7.3.4\\xamarin.kotlinx.serialization.core.jvm.1.7.3.4.nupkg.sha512",
+    "C:\\Users\\Hp\\.nuget\\packages\\microsoft.netcore.app.runtime.mono.android-x64\\9.0.10\\microsoft.netcore.app.runtime.mono.android-x64.9.0.10.nupkg.sha512",
+    "C:\\Users\\Hp\\.nuget\\packages\\microsoft.netcore.app.runtime.mono.android-arm64\\9.0.10\\microsoft.netcore.app.runtime.mono.android-arm64.9.0.10.nupkg.sha512",
+    "C:\\Users\\Hp\\.nuget\\packages\\microsoft.netcore.app.runtime.mono.iossimulator-x64\\9.0.10\\microsoft.netcore.app.runtime.mono.iossimulator-x64.9.0.10.nupkg.sha512",
+    "C:\\Users\\Hp\\.nuget\\packages\\microsoft.netcore.app.runtime.mono.maccatalyst-x64\\9.0.10\\microsoft.netcore.app.runtime.mono.maccatalyst-x64.9.0.10.nupkg.sha512",
     "C:\\Users\\Hp\\.nuget\\packages\\microsoft.windows.sdk.net.ref\\10.0.19041.57\\microsoft.windows.sdk.net.ref.10.0.19041.57.nupkg.sha512"
   ],
   "logs": []

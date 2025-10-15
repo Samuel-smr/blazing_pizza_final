@@ -43,3 +43,4 @@ D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\Blazzin
 D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\BlazzingPizza\BlazzingPizza.Shared\obj\Debug\net9.0\compressed\gncjjfepsk-iahulk2e06.gz
 D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\BlazzingPizza\BlazzingPizza.Shared\obj\Debug\net9.0\compressed\0b7a1gu2ei-a9psvnqkry.gz
 D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\BlazzingPizza\BlazzingPizza.Shared\obj\Debug\net9.0\compressed\3mccorw2te-ncetp8mlyh.gz
+D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\BlazzingPizza\BlazzingPizza.Shared\obj\Debug\net9.0\BlazzingPizza.Shared.sourcelink.json

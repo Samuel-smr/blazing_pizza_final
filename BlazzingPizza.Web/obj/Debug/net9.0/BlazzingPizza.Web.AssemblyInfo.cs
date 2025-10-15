@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BlazzingPizza.Web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3f6333175281d886b2986eba3ce9411323df761c")]
 [assembly: System.Reflection.AssemblyProductAttribute("BlazzingPizza.Web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BlazzingPizza.Web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

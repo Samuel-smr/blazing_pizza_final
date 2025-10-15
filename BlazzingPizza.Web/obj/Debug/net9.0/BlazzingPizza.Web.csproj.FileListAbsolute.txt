@@ -168,3 +168,4 @@ D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\Blazzin
 D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\BlazzingPizza\BlazzingPizza.Web\obj\Debug\net9.0\compressed\23vvk519kj-m1cac4k06w.gz
 D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\BlazzingPizza\BlazzingPizza.Web\obj\Debug\net9.0\compressed\yygpl9eklv-iahulk2e06.gz
 D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\BlazzingPizza\BlazzingPizza.Web\obj\Debug\net9.0\compressed\v4nys96u41-a9psvnqkry.gz
+D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\BlazzingPizza\BlazzingPizza.Web\obj\Debug\net9.0\BlazzingPizza.Web.sourcelink.json

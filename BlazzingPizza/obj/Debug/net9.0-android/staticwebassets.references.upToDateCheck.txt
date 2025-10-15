@@ -13,3 +13,5 @@ D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\Blazzin
 D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\BlazzingPizza\BlazzingPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
 D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\BlazzingPizza\BlazzingPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
 D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\BlazzingPizza\BlazzingPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\BlazzingPizza\BlazzingPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\Kuliah\Semester 5\Pemrograman Mobile\Pemrograman Mobile\BlazzingPizza\BlazzingPizza\BlazzingPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
